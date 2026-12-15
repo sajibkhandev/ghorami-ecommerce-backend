@@ -12,6 +12,7 @@ const EditCategory = require('./productRoutes/editCategory')
 const CreateSubCategory = require('./productRoutes/createSubCategory')
 const ViewSubCategory = require('./productRoutes/viewSubCategory')
 const CreateProduct = require('./productRoutes/createProduct')
+const ViewProduct = require('./productRoutes/viewProduct')
 
 _.use('/authentication',Registration)
 _.use('/authentication',Login)
@@ -26,6 +27,7 @@ _.use('/product',EditCategory)
 _.use('/product',CreateSubCategory)
 _.use('/product',ViewSubCategory)
 _.use('/product',CreateProduct)
+_.use('/product',ViewProduct)
 
 
 module.exports=_
