@@ -14,6 +14,7 @@ const ViewSubCategory = require('./productRoutes/viewSubCategory')
 const CreateProduct = require('./productRoutes/createProduct')
 const ViewProduct = require('./productRoutes/viewProduct')
 const CreateVarient = require('./productRoutes/createVarient')
+const CreateDiscount = require('./productRoutes/createDiscount')
 
 _.use('/authentication',Registration)
 _.use('/authentication',Login)
@@ -30,6 +31,7 @@ _.use('/product',ViewSubCategory)
 _.use('/product',CreateProduct)
 _.use('/product',ViewProduct)
 _.use('/product',CreateVarient)
+_.use('/product',CreateDiscount)
 
 
 module.exports=_
